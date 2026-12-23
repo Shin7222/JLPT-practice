@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+<<<<<<< HEAD
   // Katakana terkunci: akses paksa dialihkan ke hiragana
   async redirects() {
     return [
@@ -11,6 +12,9 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+=======
+  /* config options here */
+>>>>>>> 124c45fbd3def5b22bfc3306f21ce719bfadfe6d
 };
 
 export default nextConfig;

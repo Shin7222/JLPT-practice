@@ -1,4 +1,9 @@
+<<<<<<< HEAD
 import HiraganaQuiz from "../../../components/HiraganaQuiz";
+=======
+import KanaQuiz from "../../../components/KanaQuiz";
+import { hiraganaList } from "../../../data/hiragana";
+>>>>>>> 124c45fbd3def5b22bfc3306f21ce719bfadfe6d
 
 export default function HiraganaQuizPage() {
   return (
@@ -10,7 +15,11 @@ export default function HiraganaQuizPage() {
         Pilih romaji yang tepat untuk huruf yang ditampilkan
       </p>
 
+<<<<<<< HEAD
       <HiraganaQuiz />
+=======
+      <KanaQuiz list={hiraganaList} />
+>>>>>>> 124c45fbd3def5b22bfc3306f21ce719bfadfe6d
     </section>
   );
 }
